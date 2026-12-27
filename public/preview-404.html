@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>agency.ai — Preview</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0b0f19;
+      color: #f9fafb;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 460px;
+      width: 100%;
+      background: #111827;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #6366f1;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 22px; margin-bottom: 12px; }
+    p { font-size: 14px; line-height: 1.6; opacity: 0.8; margin-bottom: 24px; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    a {
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .primary { background: #6366f1; color: #fff; }
+    .secondary { border: 1px solid rgba(148, 163, 184, 0.35); color: #f9fafb; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Static Preview</span>
+    <h1>agency.ai</h1>
+    <p>Dynamic detail routes require server deployment. Deploy to Vercel or Node.js for full functionality.</p>
+    <div class="actions">
+      <a class="primary" href="/agency-ai-landing/">Back Home</a>
+      <a class="secondary" href="https://github.com/Artin990/agency-ai-landing" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </main>
+</body>
+</html>
