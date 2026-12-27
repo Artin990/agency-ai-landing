@@ -7,7 +7,7 @@ export default function Hero() {
       className="flex flex-col items-center gap-6 py-20 px-4 sm:px-12 lg:px-24 xl:px-40 text-center w-full overflow-hidden text-gray-700 dark:text-white"
     >
       <div className="inline-flex items-center gap-2 border border-gray-300 dark:border-gray-700 p-1.5 pr-4 rounded-full">
-        <img className="w-20" src="/assets/group_profile.png" alt="" />
+        <img className="w-20" src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/group_profile.png`} alt="" />
         <p className="text-xs font-medium text-gray-700 dark:text-gray-300">
           Trusted by 10k+ people
         </p>
@@ -27,9 +27,9 @@ export default function Hero() {
       </p>
 
       <div className="relative">
-        <img src="/assets/hero_img.png" alt="" className="w-full max-w-6xl" />
+        <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/hero_img.png`} alt="" className="w-full max-w-6xl" />
         <img
-          src="/assets/bgImage1.png"
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/bgImage1.png`}
           alt=""
           className="absolute -top-40 -right-40 sm:-top-100 sm:-right-70 -z-1 dark:hidden pointer-events-none"
         />

@@ -58,7 +58,7 @@ export default function Contact() {
           </p>
           <div className="flex pl-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900">
             <img
-              src="/assets/person_icon.svg"
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/person_icon.svg`}
               alt=""
               className="w-4 h-auto my-auto opacity-70 dark:invert"
             />
@@ -80,7 +80,7 @@ export default function Contact() {
           </p>
           <div className="flex pl-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900">
             <img
-              src="/assets/email_icon.svg"
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/email_icon.svg`}
               alt=""
               className="w-4 h-auto my-auto opacity-70 dark:invert"
             />
@@ -117,7 +117,7 @@ export default function Contact() {
           className="w-max flex items-center gap-2 bg-[#5044E5] hover:bg-[#4338ca] text-white text-sm px-10 py-3 rounded-full cursor-pointer hover:scale-103 transition-all disabled:opacity-70"
         >
           <span>{loading ? "Submitting..." : "Submit"}</span>
-          <img src="/assets/arrow_icon.svg" alt="" className="w-4 h-auto" />
+          <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/arrow_icon.svg`} alt="" className="w-4 h-auto" />
         </button>
       </form>
     </section>

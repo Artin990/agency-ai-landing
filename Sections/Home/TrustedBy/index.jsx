@@ -2,12 +2,12 @@ import React from "react";
 
 export default function TrustedBy() {
   const companyLogos = [
-    "/assets/microsoft_logo.png",
-    "/assets/zoom_logo.png",
-    "/assets/rakuten_logo.png",
-    "/assets/coinbase_logo.png",
-    "/assets/airbnb_logo.svg",
-    "/assets/google_logo.svg",
+    `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/microsoft_logo.png`,
+    `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/zoom_logo.png`,
+    `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/rakuten_logo.png`,
+    `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/coinbase_logo.png`,
+    `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/airbnb_logo.svg`,
+    `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/google_logo.svg`,
   ];
 
   return (

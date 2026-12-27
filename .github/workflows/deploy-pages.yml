@@ -29,6 +29,7 @@ jobs:
       - run: npm run build
         env:
           GITHUB_PAGES: "true"
+          NEXT_PUBLIC_BASE_PATH: "/agency-ai-landing"
       - run: touch out/.nojekyll
       - run: cp public/preview-404.html out/404.html
       - uses: actions/configure-pages@v5

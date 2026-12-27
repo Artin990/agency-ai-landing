@@ -5,42 +5,42 @@ export default function Teams() {
     {
       name: "Haley Carter",
       title: "CEO & founder",
-      image: "/assets/team1.jpg",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/team1.jpg`,
     },
     {
       name: "James Walker",
       title: "Ads manager",
-      image: "/assets/team2.jpg",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/team2.jpg`,
     },
     {
       name: "Jessica Morgan",
       title: "Vice president",
-      image: "/assets/team3.jpg",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/team3.jpg`,
     },
     {
       name: "Ashley Bennett",
       title: "Marketing & sales",
-      image: "/assets/team4.jpg",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/team4.jpg`,
     },
     {
       name: "Emily Parker",
       title: "Content marketer",
-      image: "/assets/team5.jpg",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/team5.jpg`,
     },
     {
       name: "Ryan Mitchell",
       title: "Content writer",
-      image: "/assets/team6.jpg",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/team6.jpg`,
     },
     {
       name: "Megan Brooks",
       title: "Performance manager",
-      image: "/assets/team7.jpg",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/team7.jpg`,
     },
     {
       name: "Amber Foster",
       title: "Senior writer",
-      image: "/assets/team8.jpg",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/team8.jpg`,
     },
   ];
 

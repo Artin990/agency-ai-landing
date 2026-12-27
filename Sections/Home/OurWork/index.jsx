@@ -6,18 +6,18 @@ export default function OurWork() {
       title: "Mobile app marketing",
       description:
         "We turn bold ideas into powerful digital solutions that connect...",
-      image: "/assets/work_mobile_app.png",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/work_mobile_app.png`,
     },
     {
       title: "Dashboard management",
       description: "We help you execute your plan and deliver results.",
-      image: "/assets/work_dashboard_management.png",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/work_dashboard_management.png`,
     },
     {
       title: "Fitness app promotion",
       description:
         "We help you create a marketing strategy that drives results.",
-      image: "/assets/work_fitness_app.png",
+      image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/work_fitness_app.png`,
     },
   ];
 

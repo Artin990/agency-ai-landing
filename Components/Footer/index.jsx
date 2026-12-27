@@ -29,7 +29,7 @@ export default function Footer() {
       <div className="flex justify-between lg:items-center max-lg:flex-col gap-10">
         <div className="space-y-5 text-sm text-gray-700 dark:text-gray-400">
           <img
-            src={isDark ? "/assets/logo_dark.svg" : "/assets/logo.svg"}
+            src={isDark ? `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/logo_dark.svg` : `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/logo.svg`}
             alt=""
             className="w-32 sm:w-44"
           />
@@ -90,7 +90,7 @@ export default function Footer() {
             aria-label="Facebook"
             className="opacity-70 hover:opacity-100 transition-opacity"
           >
-            <img src="/assets/facebook_icon.svg" alt="" className="w-4 h-4 dark:invert" />
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/facebook_icon.svg`} alt="" className="w-4 h-4 dark:invert" />
           </a>
           <a
             href="https://twitter.com"
@@ -99,7 +99,7 @@ export default function Footer() {
             aria-label="Twitter"
             className="opacity-70 hover:opacity-100 transition-opacity"
           >
-            <img src="/assets/twitter_icon.svg" alt="" className="w-4 h-4 dark:invert" />
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/twitter_icon.svg`} alt="" className="w-4 h-4 dark:invert" />
           </a>
           <a
             href="https://instagram.com"
@@ -108,7 +108,7 @@ export default function Footer() {
             aria-label="Instagram"
             className="opacity-70 hover:opacity-100 transition-opacity"
           >
-            <img src="/assets/instagram_icon.svg" alt="" className="w-4 h-4 dark:invert" />
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/instagram_icon.svg`} alt="" className="w-4 h-4 dark:invert" />
           </a>
           <a
             href="https://linkedin.com"
@@ -117,7 +117,7 @@ export default function Footer() {
             aria-label="LinkedIn"
             className="opacity-70 hover:opacity-100 transition-opacity"
           >
-            <img src="/assets/linkedin_icon.svg" alt="" className="w-4 h-4 dark:invert" />
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/linkedin_icon.svg`} alt="" className="w-4 h-4 dark:invert" />
           </a>
         </div>
       </div>
